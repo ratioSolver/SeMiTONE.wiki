@@ -42,4 +42,5 @@ classDiagram
 
     constr "1" *-- "2..*" lit
     sat_core "1" *-- "*" constr
-    sat_core "1" *-- "*" theory```
+    sat_core "1" *-- "*" theory
+```
