@@ -10,6 +10,11 @@ classDiagram
         +operator!() lit
     }
 
+    class constr {
+        +propagate(const lit& p) bool
+        +get_reason(const lit& p) vector~lit~
+    }
+
     class sat_core {
         +new_var() long
         +new_clause(vector~lit~ &&lits) bool
@@ -34,4 +39,7 @@ classDiagram
         #bind(var v)
         #record(vector~lit~ &&lits) bool
     }
-```
+
+    constr "1" *-- "2..*" lit
+    sat_core "1" *-- "*" constr
+    sat_core "1" *-- "*" theory```
