@@ -9,7 +9,7 @@ config:
 ---
 classDiagram
     class lit {
-        -x: long
+        -x: var
         +operator!() lit
     }
 
@@ -19,7 +19,7 @@ classDiagram
     }
 
     class sat_core {
-        +new_var() long
+        +new_var() var
         +new_clause(vector~lit~ &&lits) bool
         +value(long v) lbool
         +value(const lit& p) lbool
