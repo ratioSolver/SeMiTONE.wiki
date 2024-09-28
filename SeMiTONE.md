@@ -3,6 +3,9 @@ The following diagram describes the structure of the project.
 ```mermaid
 ---
 title: SeMiTONE
+config:
+  look: handDrawn
+  theme: neutral
 ---
 classDiagram
     class lit {
