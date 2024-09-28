@@ -8,8 +8,11 @@ config:
   theme: neutral
 ---
 classDiagram
+    
+    direction LR
+
     class lit {
-        -x: var
+        -x: long
         +operator!() lit
     }
 
@@ -19,7 +22,7 @@ classDiagram
     }
 
     class sat_core {
-        +new_var() var
+        +new_var() long
         +new_clause(vector~lit~ &&lits) bool
         +value(long v) lbool
         +value(const lit& p) lbool
