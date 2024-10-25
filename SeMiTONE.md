@@ -31,6 +31,12 @@ classDiagram
     class sat_core {
         -watches: vector~vector~constr~~
         -assigns: vector~lbool~
+        -reason: vector~constr~
+        -level: vector~uint~
+        -prop_queue: queue~lit~
+        -trail: vector~lit~
+        -trail_lim: vector~uint~
+        -binds: map~long, set~theory~~
         +new_var() long
         +new_clause(vector~lit~ lits) bool
         +value(long v) lbool
