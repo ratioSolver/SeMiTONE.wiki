@@ -19,7 +19,7 @@ classDiagram
     }
 
     class lit {
-        -x: long
+        -x: ulong
         +op!() lit
     }
 
