@@ -11,6 +11,13 @@ classDiagram
     
     direction LR
 
+    class lbool {
+        <<enumeration>>
+        True
+        False
+        Undefined
+    }
+
     class lit {
         -x: long
         +op!() lit
@@ -23,6 +30,7 @@ classDiagram
 
     class sat_core {
         -watches: vector~vector~constr~~
+        -assigns: vector~lbool~
         +new_var() long
         +new_clause(vector~lit~ lits) bool
         +value(long v) lbool
