@@ -22,6 +22,7 @@ classDiagram
     }
 
     class sat_core {
+        -watches: vector~vector~constr~~
         +new_var() long
         +new_clause(vector~lit~ lits) bool
         +value(long v) lbool
