@@ -21,6 +21,8 @@ classDiagram
     class lit {
         -x: ulong
         +op!() lit
+        +sign() bool
+        +var() var
     }
 
     class constr {
@@ -37,9 +39,9 @@ classDiagram
         -trail: vector~lit~
         -trail_lim: vector~uint~
         -binds: vector~set~theory~~
-        +new_var() long
+        +new_var() var
         +new_clause(vector~lit~ lits) bool
-        +value(long v) lbool
+        +value(var v) lbool
         +value(lit p) lbool
         +assume(lit p) bool
         +propagate() bool
