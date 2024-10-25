@@ -63,7 +63,7 @@ classDiagram
         #record(vector~lit~ lits) bool
     }
 
-    constr "1" *-- "2..*" lit
+    constr "1" *-- "1..*" lit
     sat_core "1" *-- "*" constr
     sat_core "1" *-- "*" theory
 ```
