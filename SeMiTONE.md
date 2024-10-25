@@ -36,7 +36,7 @@ classDiagram
         -prop_queue: queue~lit~
         -trail: vector~lit~
         -trail_lim: vector~uint~
-        -binds: map~long, set~theory~~
+        -binds: map~long,set~theory~~
         +new_var() long
         +new_clause(vector~lit~ lits) bool
         +value(long v) lbool
